@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maíra Sampaio | Advocacia Previdenciária e Trabalhista em Barra do Garças, MT</title>
+<meta name="description" content="Advocacia previdenciária (INSS) e trabalhista em Barra do Garças, MT. Dra. Maíra Sampaio, OAB/MT 17.444-O. Atendimento jurídico competente e personalizado.">
+<meta property="og:title" content="Maíra Sampaio | Advocacia">
+<meta property="og:description" content="Previdenciário (INSS) e trabalhista em Barra do Garças, MT. Conte com um atendimento jurídico competente e personalizado.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="foto-maira.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#17100B; --deep2:#221507; --panel:#201408;
+  --orange:#E8761E; --orange-soft:#F2A65A; --orange-pale:#F8C48A;
+  --ivory:#FAF5ED; --cream:#F4E9D8; --paper:#FFFDF9;
+  --ink:#2B1D11; --muted:#75624D; --line:#E4D5BE;
+  --serif:'Spectral', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--orange)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.14}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.55rem 0 .8rem}
+h2 em, h1 em{font-style:italic;color:var(--orange)}
+.lead{color:var(--muted);max-width:56ch}
+section{padding:92px 0}
+.sec-head{max-width:720px;margin-bottom:46px}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--orange);color:#fff;font-weight:700;font-size:.98rem;padding:.95rem 1.7rem;border-radius:999px;transition:.25s;border:1px solid var(--orange)}
+.btn:hover{background:#C85F10;border-color:#C85F10;transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;fill:#fff;flex:none}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#CBB894}
+.micro{font-size:.82rem;color:#B9A98F;margin-top:.7rem}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(250,245,237,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:76px}
+.brand{display:flex;align-items:center;gap:.8rem}
+.mono{width:46px;height:46px;flex:none;border-radius:11px;background:var(--deep);border:1.5px solid var(--orange);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.02rem;color:var(--orange-soft);letter-spacing:.04em}
+.brand .bt{line-height:1.15}
+.brand .bt b{font-family:var(--serif);font-weight:600;font-size:1.12rem;display:block}
+.brand .bt span{font-size:.68rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+nav.main{display:flex;gap:2rem}
+nav.main a{font-size:.92rem;font-weight:600;color:var(--ink);position:relative;padding:.3rem 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--orange);transition:.25s}
+nav.main a:hover::after{width:100%}
+.hcta{display:inline-flex;align-items:center;gap:.5rem;background:var(--deep);color:var(--ivory);font-weight:700;font-size:.88rem;padding:.62rem 1.15rem;border-radius:999px;transition:.25s}
+.hcta svg{width:17px;height:17px;fill:var(--orange-soft)}
+.hcta:hover{background:var(--orange)}
+.hcta:hover svg{fill:#fff}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger svg{width:26px;height:26px;stroke:var(--ink)}
+.mmenu{display:none;flex-direction:column;background:var(--ivory);border-bottom:1px solid var(--line);padding:.6rem 24px 1.1rem}
+.mmenu a{padding:.65rem 0;font-weight:600;border-bottom:1px solid #EFE4D0}
+.mmenu a:last-child{border-bottom:0}
+.mmenu.open{display:flex}
+/* hero */
+.hero{background:radial-gradient(1100px 520px at 85% -10%, #3A2008 0%, transparent 55%), radial-gradient(700px 500px at -10% 110%, #2A1807 0%, transparent 50%), var(--deep);color:var(--ivory);padding:158px 0 84px;position:relative}
+.hero .eyebrow{color:var(--orange-soft)}
+.hero h1{font-size:clamp(2.35rem,5.2vw,3.9rem);max-width:15.5em;margin:.8rem 0 1rem;color:#FBF6EC}
+.hero .sub{font-weight:800;font-size:clamp(1.02rem,1.6vw,1.18rem);color:#F3E7D3;max-width:44ch}
+.hero .para{color:#CBB894;margin-top:.7rem;max-width:52ch;font-size:1.02rem}
+.hero .para i{color:var(--orange-pale)}
+.hero-cta{margin-top:2rem}
+.hero .micro{color:#9A8663}
+.seals{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.4rem}
+.seal{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #4A3520;border-radius:999px;padding:.5rem 1rem;font-size:.83rem;font-weight:600;color:#EAD9BC;background:rgba(255,255,255,.03)}
+.seal i{width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none}
+.hero-rule{height:1px;background:linear-gradient(90deg, var(--orange), transparent 65%);margin-top:3rem;opacity:.7}
+/* dor */
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.dor-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:1.7rem 1.6rem}
+.dor-card h3{font-size:1.22rem;margin-bottom:.5rem}
+.dor-card p{color:var(--muted);font-size:.95rem}
+.dor-card .n{font-family:var(--serif);font-style:italic;color:var(--orange);font-size:1rem;display:block;margin-bottom:.7rem}
+/* areas */
+.areas{background:var(--cream)}
+.area-list{border-top:1px solid #DECBA9}
+.area-row{display:grid;grid-template-columns:84px 1fr 1.35fr;gap:1.4rem;align-items:baseline;padding:1.65rem .4rem;border-bottom:1px solid #DECBA9;transition:.25s}
+.area-row:hover{background:rgba(255,255,255,.45)}
+.area-row .num{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--orange)}
+.area-row h3{font-size:1.45rem}
+.area-row p{color:var(--muted);font-size:.97rem}
+.area-ico{width:44px;height:44px;border:1px solid #D9C096;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:.4rem}
+.area-ico svg{width:21px;height:21px;stroke:var(--orange);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* sobre */
+.sobre{background:var(--ivory)}
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:4rem;align-items:center}
+.sobre-grid>*{min-width:0}
+.arch-panel{position:relative;background:var(--deep);border-radius:26px;padding:2.2rem 2.2rem 2.4rem;max-width:430px;width:100%}
+.arch-panel::before{content:"";position:absolute;inset:12px;border:1px solid #4A3520;border-radius:19px;pointer-events:none}
+.arch{border-radius:200px 200px 14px 14px;overflow:hidden;border:3px solid var(--orange);aspect-ratio:4/5;background:#3A2A18}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch-cap{display:flex;justify-content:space-between;align-items:center;margin-top:1.15rem;color:#EAD9BC;font-size:.85rem;font-weight:600;position:relative;z-index:1}
+.arch-cap b{font-family:var(--serif);font-weight:600;font-size:1rem;color:#FBF6EC}
+.cred{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 34px rgba(23,16,11,.20);padding:.8rem 1.05rem;z-index:2}
+.cred b{display:block;font-family:var(--serif);font-size:1.02rem;font-weight:600}
+.cred span{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.cred.c1{top:34px;right:-34px}
+.cred.c2{bottom:96px;left:-40px}
+.ficha{margin-top:1.8rem;border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden}
+.ficha div{display:flex;gap:1rem;padding:.8rem 1.2rem;border-bottom:1px solid #EFE4D0;font-size:.95rem}
+.ficha div:last-child{border-bottom:0}
+.ficha dt{font-weight:800;min-width:118px;color:var(--ink)}
+.ficha dd{color:var(--muted)}
+.sobre-txt p{color:var(--muted);margin-bottom:1rem}
+.sobre-txt p b{color:var(--ink)}
+.quote{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--ink);border-left:3px solid var(--orange);padding-left:1.1rem;margin:1.4rem 0}
+/* diferenciais */
+.dif{background:var(--deep);color:var(--ivory)}
+.dif h2{color:#FBF6EC}
+.dif .lead{color:#CBB894}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.dif-card{border:1px solid #4A3520;border-radius:18px;padding:1.7rem 1.5rem;background:rgba(255,255,255,.02)}
+.dif-card h3{font-size:1.18rem;margin:.9rem 0 .45rem;color:#FBF6EC}
+.dif-card p{color:#BFAE8D;font-size:.93rem}
+.dif-ico{width:46px;height:46px;border:1px solid var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.dif-ico svg{width:22px;height:22px;stroke:var(--orange-soft);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* atendimento */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:st}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:1.6rem 1.5rem}
+.step .n{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--orange)}
+.step h3{font-size:1.15rem;margin:.5rem 0 .4rem}
+.step p{color:var(--muted);font-size:.93rem}
+.sigilo{margin-top:1.6rem;display:flex;gap:.8rem;align-items:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;color:var(--muted);font-size:.94rem}
+.sigilo svg{width:20px;height:20px;stroke:var(--orange);fill:none;stroke-width:1.7;flex:none;margin-top:.15rem}
+/* contato */
+.contato{background:var(--cream)}
+.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.cont-grid>*,.dor-grid>*,.dif-grid>*,.steps>*{min-width:0}
+.addr{background:var(--deep);color:var(--ivory);border-radius:20px;padding:2rem}
+.addr h3{color:#FBF6EC;font-size:1.35rem;margin-bottom:.6rem}
+.addr p{color:#D8C39C;font-size:.97rem}
+.addr .big{font-family:var(--serif);font-size:1.3rem;color:#FBF6EC;line-height:1.45;margin:.8rem 0}
+.chan{display:flex;flex-direction:column;gap:.8rem;margin-top:1.6rem}
+.chan a{display:flex;align-items:center;gap:.8rem;border:1px solid #4A3520;border-radius:14px;padding:.95rem 1.1rem;font-weight:700;color:#F3E7D3;transition:.25s}
+.chan a:hover{border-color:var(--orange);background:rgba(255,255,255,.03)}
+.chan svg{width:21px;height:21px;fill:var(--orange-soft);flex:none}
+.chan .ig svg{fill:none;stroke:var(--orange-soft);stroke-width:1.8}
+form{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:2rem}
+form h3{font-size:1.35rem;margin-bottom:.4rem}
+form p{color:var(--muted);font-size:.93rem;margin-bottom:1.3rem}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:.35rem}
+input,select,textarea{width:100%;min-width:0;font-family:var(--sans);font-size:.97rem;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:11px;padding:.78rem .9rem;margin-bottom:1rem;outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(232,118,30,.15)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;cursor:pointer;font-family:var(--sans)}
+/* footer */
+footer{background:var(--deep);color:#CBB894;padding:64px 0 34px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2.4rem;border-bottom:1px solid #3A2812}
+footer h4{font-family:var(--serif);color:#FBF6EC;font-size:1.1rem;margin-bottom:.8rem;font-weight:600}
+footer a{display:block;padding:.28rem 0;font-size:.94rem}
+footer a:hover{color:var(--orange-soft)}
+footer p{font-size:.94rem;max-width:38ch}
+.f-bot{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;padding-top:1.5rem;font-size:.82rem;color:#8A744F}
+/* whatsapp float */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(18,90,40,.35);transition:.25s}
+.wa-float:hover{transform:translateY(-3px)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition:none !important}
+}
+@media (max-width:1020px){
+  .dif-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .sobre-grid{grid-template-columns:1fr;gap:3rem}
+  .arch-panel{margin:0 auto}
+  .cont-grid{grid-template-columns:1fr;gap:2.4rem}
+}
+@media (max-width:860px){
+  nav.main,.hcta{display:none}
+  .burger{display:block}
+  section{padding:66px 0}
+  .hero{padding:128px 0 66px}
+  .dor-grid{grid-template-columns:1fr}
+  .area-row{grid-template-columns:52px 1fr;grid-template-rows:auto auto}
+  .area-row p{grid-column:2}
+  .f-grid{grid-template-columns:1fr}
+  .cred.c1{right:4px}
+  .cred.c2{left:4px}
+}
+@media (max-width:520px){
+  .dif-grid,.steps,.frow{grid-template-columns:1fr}
+  .arch-panel{padding:1.4rem 1.4rem 1.6rem}
+  .ficha div{flex-direction:column;gap:.1rem}
+  .ficha dt{min-width:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#inicio" aria-label="Maíra Sampaio Advocacia">
+      <span class="mono">MS</span>
+      <span class="bt"><b>Maíra Sampaio</b><span>Advocacia</span></span>
+    </a>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="hcta" href="https://wa.me/5566999558723?text=Ol%C3%A1%2C%20Dra.%20Ma%C3%ADra.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mmenu" id="mmenu" aria-label="Menu móvel">
+    <a href="#inicio">Início</a>
+    <a href="#areas">Áreas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="eyebrow rv">Advocacia Previdenciária e Trabalhista · Barra do Garças/MT</p>
+    <h1 class="rv">Seus direitos previdenciários e trabalhistas, defendidos com <em>proximidade</em>.</h1>
+    <p class="sub rv">Previdenciário (INSS) e trabalhista com atendimento pessoal da Dra. Maíra Sampaio, em escritório físico em Barra do Garças.</p>
+    <p class="para rv"><i>“Conte com um atendimento jurídico competente e personalizado”</i>: é assim que a Dra. Maíra recebe cada cliente, do primeiro contato à orientação completa sobre o caso.</p>
+    <div class="hero-cta rv">
+      <a class="btn" href="https://wa.me/5566999558723?text=Ol%C3%A1%2C%20Dra.%20Ma%C3%ADra.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+        Falar no WhatsApp
+      </a>
+      <p class="micro">Atendimento com sigilo profissional, sem compromisso.</p>
+    </div>
+    <div class="seals rv">
+      <span class="seal"><i></i>OAB/MT 17.444-O</span>
+      <span class="seal"><i></i>Escritório em Barra do Garças</span>
+      <span class="seal"><i></i>Atendimento personalizado</span>
+    </div>
+    <div class="hero-rule"></div>
+  </div>
+</section>
+
+<section id="dor">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Como posso ajudar</p>
+      <h2>Quando o direito parece <em>distante</em>, orientação faz a diferença.</h2>
+      <p class="lead">Muitas pessoas chegam sem saber se têm direito a um benefício ou a uma verba trabalhista. O primeiro passo é entender o seu caso com calma.</p>
+    </div>
+    <div class="dor-grid">
+      <article class="dor-card rv">
+        <span class="n">INSS</span>
+        <h3>Benefício negado ou parado</h3>
+        <p>Um pedido negado ou sem resposta no INSS gera insegurança e aperto no orçamento. É possível analisar o motivo da negativa e os caminhos disponíveis para o seu caso.</p>
+      </article>
+      <article class="dor-card rv">
+        <span class="n">Trabalho</span>
+        <h3>Dúvidas sobre seus direitos</h3>
+        <p>Verbas rescisórias, horas extras, FGTS e registro em carteira são dúvidas comuns de quem saiu de um emprego ou ainda está trabalhando. Entenda o que a lei prevê para a sua situação.</p>
+      </article>
+      <article class="dor-card rv">
+        <span class="n">MEI</span>
+        <h3>Quem trabalha por conta própria</h3>
+        <p>Quem é MEI ou contribuinte individual paga INSS todo mês, mas nem sempre conhece os direitos que essa contribuição garante. Informação clara evita perder prazos e benefícios.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Áreas de atuação</p>
+      <h2>Atuação jurídica</h2>
+      <p class="lead">Orientação profissional em previdenciário e trabalhista, com análise individual de cada caso.</p>
+    </div>
+    <div class="area-list">
+      <article class="area-row rv">
+        <span class="num">01</span>
+        <div>
+          <span class="area-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 16l2 2 4-4"/></svg></span>
+          <h3>Aposentadorias</h3>
+        </div>
+        <p>Aposentadoria por idade, por tempo de contribuição e outras modalidades do INSS, com análise do seu histórico de contribuições e do melhor momento para pedir.</p>
+      </article>
+      <article class="area-row rv">
+        <span class="num">02</span>
+        <div>
+          <span class="area-ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></span>
+          <h3>Benefícios por incapacidade</h3>
+        </div>
+        <p>Auxílio por incapacidade temporária e aposentadoria por incapacidade permanente, com orientação sobre perícia médica, documentos e prazos do INSS.</p>
+      </article>
+      <article class="area-row rv">
+        <span class="num">03</span>
+        <div>
+          <span class="area-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M16 5.5a3.2 3.2 0 0 1 0 6M18.6 15.4c1.1.8 1.9 2.2 2.2 4.1"/></svg></span>
+          <h3>BPC/LOAS</h3>
+        </div>
+        <p>Benefício de prestação continuada para idosos e pessoas com deficiência em situação de vulnerabilidade, com verificação dos requisitos e da documentação necessária.</p>
+      </article>
+      <article class="area-row rv">
+        <span class="num">04</span>
+        <div>
+          <span class="area-ico"><svg viewBox="0 0 24 24"><path d="M4 7l1.2-3h13.6L20 7M4 7h16M4 7v13h16V7M9.5 20v-5.5h5V20"/></svg></span>
+          <h3>MEI e contribuinte individual</h3>
+        </div>
+        <p>Quem é MEI ou contribui por conta própria também tem direitos no INSS: aposentadoria por idade, benefício por incapacidade, salário-maternidade e pensão por morte.</p>
+      </article>
+      <article class="area-row rv">
+        <span class="num">05</span>
+        <div>
+          <span class="area-ico"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/></svg></span>
+          <h3>Direitos trabalhistas</h3>
+        </div>
+        <p>Verbas rescisórias, horas extras, FGTS, registro em carteira e demais direitos de quem trabalha ou trabalhou, com análise do contrato e dos documentos do vínculo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="arch-panel rv">
+      <div class="arch"><img src="foto-maira.jpg" alt="Dra. Maíra Sampaio, advogada em Barra do Garças"></div>
+      <div class="arch-cap"><span>Advogada</span><b>Dra. Maíra Sampaio</b></div>
+      <div class="cred c1"><span>Inscrição</span><b>OAB/MT 17.444-O</b></div>
+      <div class="cred c2"><span>Escritório</span><b>Barra do Garças · MT</b></div>
+    </div>
+    <div class="sobre-txt rv">
+      <p class="eyebrow">Sobre</p>
+      <h2>Conheça a <em>Dra. Maíra</em></h2>
+      <p>A Dra. Maíra Sampaio é advogada em Barra do Garças, Mato Grosso, com atuação em <b>Direito Previdenciário (INSS)</b> e <b>Direito Trabalhista</b>. Em novembro de 2026, inaugurou seu escritório físico na cidade, um espaço pensado para receber cada cliente de forma pessoal e reservada.</p>
+      <p class="quote">“Conte com um atendimento jurídico competente e personalizado.”</p>
+      <p>Nas redes sociais, ela compartilha orientações sobre os direitos de quem contribui para o INSS, incluindo os benefícios de quem é MEI, para que mais pessoas conheçam e busquem os seus direitos.</p>
+      <dl class="ficha">
+        <div><dt>Nome</dt><dd>Dra. Maíra Sampaio</dd></div>
+        <div><dt>Áreas</dt><dd>Previdenciário (INSS) e Trabalhista</dd></div>
+        <div><dt>Escritório</dt><dd>Rua Presidente Vargas, 880, Sala 01, Barra do Garças/MT</dd></div>
+        <div><dt>WhatsApp</dt><dd>(66) 99955-8723</dd></div>
+        <div><dt>Instagram</dt><dd>@advogadamairasampaio</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="dif">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Diferenciais</p>
+      <h2>Um atendimento feito para <em>você</em>.</h2>
+      <p class="lead">Quem procura orientação jurídica precisa de clareza e de alguém que acompanhe o caso de perto.</p>
+    </div>
+    <div class="dif-grid">
+      <article class="dif-card rv">
+        <span class="dif-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/></svg></span>
+        <h3>Atendimento pessoal</h3>
+        <p>Você é atendido pela própria Dra. Maíra, que conhece o seu caso desde o primeiro contato.</p>
+      </article>
+      <article class="dif-card rv">
+        <span class="dif-ico"><svg viewBox="0 0 24 24"><path d="M4 21h16M6 21V4h9v17M15 9h3v12M9 8h3M9 12h3M9 16h3"/></svg></span>
+        <h3>Escritório na cidade</h3>
+        <p>Escritório físico novo em Barra do Garças, inaugurado em novembro de 2026, para atendimento presencial com hora marcada.</p>
+      </article>
+      <article class="dif-card rv">
+        <span class="dif-ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+        <h3>Sigilo profissional</h3>
+        <p>Suas informações e documentos são tratados com sigilo, conforme as normas da advocacia.</p>
+      </article>
+      <article class="dif-card rv">
+        <span class="dif-ico"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5v-3.5H5.5A1.5 1.5 0 0 1 4 14.5v-9z"/></svg></span>
+        <h3>Clareza na orientação</h3>
+        <p>Explicações em linguagem simples, para você entender seus direitos e cada etapa do caminho.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="atendimento">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Atendimento</p>
+      <h2>Como funciona o <em>atendimento</em></h2>
+      <p class="lead">Um processo simples e organizado, do primeiro contato à definição dos próximos passos.</p>
+    </div>
+    <div class="steps">
+      <article class="step rv"><span class="n">01</span><h3>Contato inicial</h3><p>Você chama no WhatsApp ou vai ao escritório e conta, com suas palavras, o que está acontecendo.</p></article>
+      <article class="step rv"><span class="n">02</span><h3>Análise do caso</h3><p>A Dra. Maíra analisa sua situação e os documentos disponíveis para entender os direitos envolvidos.</p></article>
+      <article class="step rv"><span class="n">03</span><h3>Orientação jurídica</h3><p>Você recebe uma orientação clara sobre as possibilidades do seu caso, sem promessas e sem juridiquês.</p></article>
+      <article class="step rv"><span class="n">04</span><h3>Próximos passos</h3><p>Juntos, vocês definem os próximos passos e os documentos necessários para seguir com segurança.</p></article>
+    </div>
+    <div class="sigilo rv">
+      <svg viewBox="0 0 24 24" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <p>Tudo o que você compartilhar no atendimento é tratado com sigilo profissional. Este site tem caráter informativo e não substitui a análise individual do seu caso.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Contato</p>
+      <h2>Entre em <em>contato</em></h2>
+      <p class="lead">Solicite informações sobre atendimento pelos canais profissionais ou pelo formulário. A mensagem chega direto no WhatsApp da Dra. Maíra.</p>
+    </div>
+    <div class="cont-grid">
+      <div class="rv">
+        <div class="addr">
+          <h3>Escritório</h3>
+          <p class="big">Rua Presidente Vargas, 880, Sala 01<br>Barra do Garças · MT</p>
+          <p>Atendimento presencial no escritório e contato pelo WhatsApp para quem prefere começar a conversa à distância.</p>
+          <div class="chan">
+            <a href="https://wa.me/5566999558723?text=Ol%C3%A1%2C%20Dra.%20Ma%C3%ADra.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+              WhatsApp (66) 99955-8723
+            </a>
+            <a class="ig" href="https://instagram.com/advogadamairasampaio" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".4"/></svg>
+              Instagram @advogadamairasampaio
+            </a>
+          </div>
+        </div>
+      </div>
+      <form id="form-contato" class="rv" novalidate>
+        <h3>Envie sua mensagem</h3>
+        <p>Preencha os dados e envie. A mensagem é montada automaticamente e aberta no seu WhatsApp.</p>
+        <div class="frow">
+          <div>
+            <label for="f-nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" placeholder="Seu nome" required>
+          </div>
+          <div>
+            <label for="f-tel">Telefone</label>
+            <input id="f-tel" name="telefone" type="tel" placeholder="(66) 90000-0000">
+          </div>
+        </div>
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto">
+          <option>Aposentadorias</option>
+          <option>Benefícios por incapacidade</option>
+          <option>BPC/LOAS</option>
+          <option>MEI e contribuinte individual</option>
+          <option>Direitos trabalhistas</option>
+          <option>Outro</option>
+        </select>
+        <label for="f-msg">Mensagem (opcional)</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte resumidamente o seu caso"></textarea>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>Maíra Sampaio · Advocacia</h4>
+        <p>Advocacia previdenciária (INSS) e trabalhista em Barra do Garças, MT. OAB/MT 17.444-O.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://wa.me/5566999558723" target="_blank" rel="noopener">WhatsApp (66) 99955-8723</a>
+        <a href="https://instagram.com/advogadamairasampaio" target="_blank" rel="noopener">Instagram @advogadamairasampaio</a>
+        <a href="#contato">Rua Presidente Vargas, 880, Sala 01, Barra do Garças/MT</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 Maíra Sampaio Advocacia. Todos os direitos reservados.</span>
+      <span>Conteúdo informativo, sem promessa de resultados.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5566999558723?text=Ol%C3%A1%2C%20Dra.%20Ma%C3%ADra.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></svg>
+</a>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mmenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  document.getElementById('form-contato').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var tel = document.getElementById('f-tel').value.trim();
+    var assunto = document.getElementById('f-assunto').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    if (!nome) { document.getElementById('f-nome').focus(); return; }
+    var linhas = ['Olá, Dra. Maíra. Meu nome é ' + nome + '.'];
+    linhas.push('Assunto: ' + assunto);
+    if (tel) linhas.push('Telefone: ' + tel);
+    if (msg) linhas.push('Mensagem: ' + msg);
+    var url = 'https://wa.me/5566999558723?text=' + encodeURIComponent(linhas.join('\n'));
+    window.open(url, '_blank');
+  });
+})();
+</script>
+</body>
+</html>
